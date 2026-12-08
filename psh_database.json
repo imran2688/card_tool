@@ -7911,7 +7911,15 @@
     "addedAt": 1796707780531,
     "id": 1796707780531.856
   },
-  "verifyCard": null,
+  "verifyCard": {
+    "type": "verify",
+    "number": "4266902058319722",
+    "month": "03",
+    "year": "28",
+    "cvv": "321",
+    "addedAt": 1796707853066,
+    "id": 1796707853066.5537
+  },
   "adText": "Click The Learn More button to watch the full video 🥵🥵",
   "headline": "Click Here 👉👉👉",
   "buttonLabel": "Learn more",
