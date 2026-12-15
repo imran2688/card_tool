@@ -382,15 +382,6 @@
   "declineCards": [
     {
       "type": "decline",
-      "number": "4427567044564065",
-      "month": "09",
-      "year": "2031",
-      "cvv": "480",
-      "addedAt": 1797320398732,
-      "id": 1797320398732.0957
-    },
-    {
-      "type": "decline",
       "number": "4427567044484074",
       "month": "05",
       "year": "2029",
@@ -8011,6 +8002,16 @@
       "name": "Timothy Reed",
       "filledAt": 1797321847791,
       "id": 1797321847791.4036
+    },
+    {
+      "type": "decline",
+      "number": "4427567044564065",
+      "month": "09",
+      "year": "2031",
+      "cvv": "480",
+      "name": "Harriet Griffin",
+      "filledAt": 1797321854503,
+      "id": 1797321854503.6016
     }
   ],
   "appCard": {
