@@ -382,15 +382,6 @@
   "declineCards": [
     {
       "type": "decline",
-      "number": "4427567044406416",
-      "month": "12",
-      "year": "2029",
-      "cvv": "725",
-      "addedAt": 1797320398732,
-      "id": 1797320398732.0974
-    },
-    {
-      "type": "decline",
       "number": "4427567044564065",
       "month": "09",
       "year": "2031",
@@ -8010,6 +8001,16 @@
       "name": "Rebecca Hughes",
       "filledAt": 1797321701303,
       "id": 1797321701303.2554
+    },
+    {
+      "type": "decline",
+      "number": "4427567044406416",
+      "month": "12",
+      "year": "2029",
+      "cvv": "725",
+      "name": "Timothy Reed",
+      "filledAt": 1797321847791,
+      "id": 1797321847791.4036
     }
   ],
   "appCard": {
