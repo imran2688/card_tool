@@ -391,15 +391,6 @@
   "declineCards": [
     {
       "type": "decline",
-      "number": "4427567044741374",
-      "month": "01",
-      "year": "2030",
-      "cvv": "551",
-      "addedAt": 1797320398732,
-      "id": 1797320398732.688
-    },
-    {
-      "type": "decline",
       "number": "4427567044385685",
       "month": "09",
       "year": "2030",
@@ -8007,6 +7998,16 @@
       "name": "Lily Bell",
       "filledAt": 1797320427498,
       "id": 1797320427498.798
+    },
+    {
+      "type": "decline",
+      "number": "4427567044741374",
+      "month": "01",
+      "year": "2030",
+      "cvv": "551",
+      "name": "Chase Murphy",
+      "filledAt": 1797320457224,
+      "id": 1797320457224.856
     }
   ],
   "appCard": {
