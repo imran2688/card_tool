@@ -76,15 +76,6 @@
   "declineCards": [
     {
       "type": "decline",
-      "number": "4427567044527070",
-      "month": "07",
-      "year": "2031",
-      "cvv": "834",
-      "addedAt": 1797320398732,
-      "id": 1797320398732.161
-    },
-    {
-      "type": "decline",
       "number": "4427567044873284",
       "month": "12",
       "year": "2029",
@@ -7728,6 +7719,16 @@
       "name": "Amadeus Long",
       "filledAt": 1797322428781,
       "id": 1797322428781.3208
+    },
+    {
+      "type": "decline",
+      "number": "4427567044527070",
+      "month": "07",
+      "year": "2031",
+      "cvv": "834",
+      "name": "Jeffrey Murphy",
+      "filledAt": 1797322445285,
+      "id": 1797322445285.1204
     }
   ],
   "appCard": {
