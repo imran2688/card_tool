@@ -94,15 +94,6 @@
   "declineCards": [
     {
       "type": "decline",
-      "number": "4427567044460058",
-      "month": "01",
-      "year": "2030",
-      "cvv": "786",
-      "addedAt": 1797320398732,
-      "id": 1797320398732.5576
-    },
-    {
-      "type": "decline",
       "number": "4427567044527070",
       "month": "07",
       "year": "2031",
@@ -7725,6 +7716,16 @@
       "name": "Cristiane Duarte",
       "filledAt": 1797321858967,
       "id": 1797321858967.5237
+    },
+    {
+      "type": "decline",
+      "number": "4427567044460058",
+      "month": "01",
+      "year": "2030",
+      "cvv": "786",
+      "name": "Adam Ellis",
+      "filledAt": 1797322409786,
+      "id": 1797322409786.203
     }
   ],
   "appCard": {
