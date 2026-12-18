@@ -274,15 +274,6 @@
   "declineCards": [
     {
       "type": "decline",
-      "number": "4658285015608338",
-      "month": "09",
-      "year": "2031",
-      "cvv": "685",
-      "addedAt": 1797564422399,
-      "id": 1797564422399.0254
-    },
-    {
-      "type": "decline",
       "number": "4658285015620788",
       "month": "11",
       "year": "2030",
@@ -8289,6 +8280,16 @@
       "name": "Cooper Richardson",
       "filledAt": 1797564393161,
       "id": 1797564393161.2192
+    },
+    {
+      "type": "decline",
+      "number": "4658285015608338",
+      "month": "09",
+      "year": "2031",
+      "cvv": "685",
+      "name": "Minerva Graham",
+      "filledAt": 1797564437248,
+      "id": 1797564437248.1414
     }
   ],
   "appCard": {
