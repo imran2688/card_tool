@@ -274,15 +274,6 @@
   "declineCards": [
     {
       "type": "decline",
-      "number": "4427567044265309",
-      "month": "02",
-      "year": "2029",
-      "cvv": "522",
-      "addedAt": 1797564302471,
-      "id": 1797564302471.088
-    },
-    {
-      "type": "decline",
       "number": "4427567044075831",
       "month": "05",
       "year": "2028",
@@ -8260,6 +8251,16 @@
       "name": "Leonardo Pacheco",
       "filledAt": 1797564314247,
       "id": 1797564314247.2092
+    },
+    {
+      "type": "decline",
+      "number": "4427567044265309",
+      "month": "02",
+      "year": "2029",
+      "cvv": "522",
+      "name": "Maxwell Washington",
+      "filledAt": 1797564319305,
+      "id": 1797564319305.856
     }
   ],
   "appCard": {
