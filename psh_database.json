@@ -271,26 +271,7 @@
       "id": 1797486189149.7312
     }
   ],
-  "declineCards": [
-    {
-      "type": "decline",
-      "number": "4427567044873284",
-      "month": "12",
-      "year": "2029",
-      "cvv": "262",
-      "addedAt": 1797320398732,
-      "id": 1797320398732.7915
-    },
-    {
-      "type": "decline",
-      "number": "4427567044288277",
-      "month": "03",
-      "year": "2030",
-      "cvv": "784",
-      "addedAt": 1797320398732,
-      "id": 1797320398732.3767
-    }
-  ],
+  "declineCards": [],
   "successItems": [
     {
       "type": "real",
