@@ -274,15 +274,6 @@
   "declineCards": [
     {
       "type": "decline",
-      "number": "4427567044601214",
-      "month": "06",
-      "year": "2031",
-      "cvv": "555",
-      "addedAt": 1797564302471,
-      "id": 1797564302471.8596
-    },
-    {
-      "type": "decline",
       "number": "4427567044265309",
       "month": "02",
       "year": "2029",
@@ -8259,6 +8250,16 @@
       "name": "Rebecca Hughes",
       "filledAt": 1797564214116,
       "id": 1797564214116.765
+    },
+    {
+      "type": "decline",
+      "number": "4427567044601214",
+      "month": "06",
+      "year": "2031",
+      "cvv": "555",
+      "name": "Leonardo Pacheco",
+      "filledAt": 1797564314247,
+      "id": 1797564314247.2092
     }
   ],
   "appCard": {
